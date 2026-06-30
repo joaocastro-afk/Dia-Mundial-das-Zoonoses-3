@@ -1,0 +1,216 @@
+
+/* =========================
+   ESTILO GERAL
+========================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Poppins', sans-serif;
+    background:#f4f8f5;
+    color:#333;
+    line-height:1.8;
+}
+
+/* =========================
+   CABEÇALHO
+========================= */
+
+header{
+    background:#2e7d32;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 10%;
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+.logo a{
+    color:white;
+    text-decoration:none;
+    font-size:28px;
+    font-weight:bold;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+    gap:25px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    font-weight:600;
+    transition:.3s;
+}
+
+nav a:hover,
+nav .ativo{
+    color:#ffe082;
+}
+
+/* =========================
+   BANNER
+========================= */
+
+.banner{
+    height:450px;
+    background:linear-gradient(rgba(0,0,0,.45),rgba(0,0,0,.45)),
+    url("https://images.unsplash.com/photo-1517849845537-4d257902454a?auto=format&fit=crop&w=1600&q=80");
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+}
+
+.banner-texto{
+    color:white;
+}
+
+.banner h1{
+    font-size:55px;
+    margin-bottom:15px;
+}
+
+.banner p{
+    font-size:22px;
+    margin-bottom:25px;
+}
+
+.botao{
+    display:inline-block;
+    background:#43a047;
+    color:white;
+    padding:15px 35px;
+    text-decoration:none;
+    border-radius:8px;
+    transition:.3s;
+}
+
+.botao:hover{
+    background:#2e7d32;
+    transform:scale(1.05);
+}
+
+/* =========================
+   CONTEÚDO
+========================= */
+
+main{
+    width:70%;
+    margin:auto;
+    padding:60px 0;
+}
+
+section{
+    margin-bottom:60px;
+}
+
+h2{
+    color:#2e7d32;
+    margin-bottom:20px;
+    font-size:34px;
+}
+
+p{
+    text-align:justify;
+    font-size:18px;
+}
+
+/* =========================
+   CARDS
+========================= */
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:white;
+    padding:30px;
+    border-radius:12px;
+    box-shadow:0 5px 15px rgba(0,0,0,.12);
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card h3{
+    color:#2e7d32;
+    margin-bottom:15px;
+}
+
+/* =========================
+   IMAGENS DAS OUTRAS PÁGINAS
+========================= */
+
+.imagem{
+    width: 250px;%;
+    border-radius:12px;
+    margin:25px 0;
+}
+
+/* =========================
+   RODAPÉ
+========================= */
+
+footer{
+    background:#1b5e20;
+    color:white;
+    text-align:center;
+    padding:35px;
+    margin-top:50px;
+}
+
+footer p{
+    text-align:center;
+    margin:8px 0;
+}
+
+/* =========================
+   RESPONSIVO
+========================= */
+
+@media(max-width:900px){
+
+header{
+    flex-direction:column;
+    gap:20px;
+}
+
+nav ul{
+    flex-direction:column;
+    text-align:center;
+}
+
+.banner{
+    height:350px;
+}
+
+.banner h1{
+    font-size:36px;
+}
+
+.banner p{
+    font-size:18px;
+}
+
+main{
+    width:90%;
+}
+
+}
+```
